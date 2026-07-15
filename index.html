@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohamed Osama Abdelmoniem - Computer Science Student, Cybersecurity Enthusiast, and Software Developer Portfolio. Building secure and scalable systems.">
+    <title>Mohamed Osama | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+    <!-- Cyber Background Canvas -->
+    <canvas id="cyber-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>M.OSAMA<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link btn-contact-nav">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Open mobile menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="grid-overlay"></div>
+            <div class="hero-container container">
+                <div class="hero-content scroll-reveal">
+                    <div class="hero-avatar-container">
+                        <div class="hero-avatar-wrapper">
+                            <img src="img/avatar.png" alt="Mohamed Osama Abdelmoniem" class="hero-avatar">
+                        </div>
+                    </div>
+                    <div class="badge-container">
+                        <span class="cyber-badge"><i data-lucide="shield-check" class="badge-icon"></i> Cybersecurity Student</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Mohamed Osama<br>
+                        <span class="text-glow">Abdelmoniem</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Computer Science Student <span class="divider">|</span> Cybersecurity Learning <span class="divider">|</span> Software Developer
+                    </h2>
+                    <p class="hero-desc">
+                        Passionate about securing networks, building scalable database applications, and developing robust software. Empowered by practical expertise in Cisco routing, Oracle databases, Linux architecture, and programming logic.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                            <i data-lucide="mail"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1vcY8FpHt6WQqt0VWvGI1IEx7y0s5Daj5/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-cv">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span>View My CV</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Terminal Window -->
+                <div class="hero-terminal scroll-reveal">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="terminal-btn close"></span>
+                            <span class="terminal-btn minimize"></span>
+                            <span class="terminal-btn maximize"></span>
+                        </div>
+                        <div class="terminal-title">osama@qaha-sec:~</div>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <!-- Terminal lines will be injected by script.js -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down to About Me">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">01.</span> About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-column scroll-reveal">
+                        <div class="about-card glass-card">
+                            <p class="about-intro">
+                                I am an undergraduate Computer Science student at <strong>Benha National University</strong> with a growing specialization in cybersecurity, networking, and backend systems.
+                            </p>
+                            <p class="about-body">
+                                I enjoy designing efficient software solutions while strengthening my practical capabilities through networking labs, database projects, and programming challenges. My core interests lie in cybersecurity operations, operating systems internals, robust networking infrastructure, secure database management, and scalable software design.
+                            </p>
+                            <p class="about-body">
+                                Through hands-on practice, I continuously refine my skills in Linux scripting, building relational databases, and simulating complex network typologies, preparing myself for secure-by-design systems architecture.
+                            </p>
+                            
+                            <div class="education-card">
+                                <div class="edu-icon-wrapper">
+                                    <i data-lucide="graduation-cap"></i>
+                                </div>
+                                <div class="edu-info">
+                                    <h3>Computer Science Student</h3>
+                                    <p class="edu-univ">Benha National University</p>
+                                    <div class="edu-meta">
+                                        <span>Graduation Year: <strong>2028</strong></span>
+                                        <span class="meta-dot">•</span>
+                                        <span>Grade: <strong class="badge-grade">Very Good</strong></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visual-column scroll-reveal">
+                        <div class="photo-wrapper">
+                            <div class="photo-border"></div>
+                            <div class="photo-container">
+                                <!-- Photo placeholder or generated image -->
+                                <img id="profile-img" src="img/avatar.png" alt="Mohamed Osama Abdelmoniem Profile" class="profile-image">
+                                <div class="scanner-line"></div>
+                            </div>
+                            <div class="photo-overlay-cyber">
+                                <div class="terminal-stats">
+                                    <div class="stat-row"><span>STATUS:</span> <span class="sec-green">SECURE</span></div>
+                                    <div class="stat-row"><span>LOC:</span> <span>QAHA, EG</span></div>
+                                    <div class="stat-row"><span>AUTH:</span> <span class="sec-cyan">STUDENT</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">02.</span> Technical Arsenal</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Category 1: Languages -->
+                    <div class="skill-category-card glass-card scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="code-2" class="category-icon text-cyan"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">C++</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-progress-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-progress-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-progress-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 2: Core Concepts -->
+                    <div class="skill-category-card glass-card scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="cpu" class="category-icon text-blue"></i>
+                            <h3>Core Concepts</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Object-Oriented Programming (OOP)</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Data Structures</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Algorithms</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Operating Systems</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span class="skill-name">Database Design & Normalization</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 3: Tools & Platforms -->
+                    <div class="skill-category-card glass-card scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="terminal" class="category-icon text-purple"></i>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag"><i data-lucide="git-branch"></i> Git</span>
+                            <span class="skill-tag"><i data-lucide="github"></i> GitHub</span>
+                            <span class="skill-tag"><i data-lucide="terminal"></i> Linux Terminal</span>
+                            <span class="skill-tag">Oracle SQL Developer</span>
+                            <span class="skill-tag">Cisco Packet Tracer</span>
+                            <span class="skill-tag">Visual Studio</span>
+                            <span class="skill-tag">Notion</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Networking & Security -->
+                    <div class="skill-category-card glass-card scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="shield" class="category-icon text-green"></i>
+                            <h3>Networking & Security</h3>
+                        </div>
+                        <ul class="skill-list-bullets">
+                            <li><i data-lucide="check" class="bullet-icon"></i> CCNA Fundamentals</li>
+                            <li><i data-lucide="check" class="bullet-icon"></i> Network Configuration & Subnetting</li>
+                            <li><i data-lucide="check" class="bullet-icon"></i> Linux Command Line Security</li>
+                            <li><i data-lucide="check" class="bullet-icon"></i> Penetration Testing Basics</li>
+                            <li><i data-lucide="check" class="bullet-icon"></i> Network Troubleshooting</li>
+                            <li><i data-lucide="check" class="bullet-icon"></i> Cybersecurity Fundamentals</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">03.</span> Featured Work</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card scroll-reveal">
+                        <div class="project-card-header">
+                            <i data-lucide="database" class="project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Repository" class="project-link"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="External Link" class="project-link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Traffic Violation Database</h3>
+                        <p class="project-card-desc">
+                            Designed and built an end-to-end relational database management system for recording traffic violations, vehicle owner profiles, and tracking license point subtractions and payment statuses. Standardized using BCNF/3NF schema normalization.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Oracle Database</span>
+                            <span class="tag">Database Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card scroll-reveal">
+                        <div class="project-card-header">
+                            <i data-lucide="car" class="project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Repository" class="project-link"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="External Link" class="project-link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Vehicle Licensing System</h3>
+                        <p class="project-card-desc">
+                            Created a structured relational modeling project handling complex vehicle registrations, license transfers, emission checks, and safety ratings. Implemented extensive database triggers, views, and integrity constraints for secure record transitions.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Oracle Database</span>
+                            <span class="tag">Data Consistency</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card scroll-reveal">
+                        <div class="project-card-header">
+                            <i data-lucide="code" class="project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Repository" class="project-link"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="External Link" class="project-link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Memory-Efficient Linked Queue</h3>
+                        <p class="project-card-desc">
+                            A high-performance implementation of a Queue data structure in C++ utilizing custom linked lists. Optimized for memory management, prevention of leaks, and fast execution speed. Includes unit tests for edge cases like overflows and underflows.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">Data Structures</span>
+                            <span class="tag">Memory Management</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card scroll-reveal">
+                        <div class="project-card-header">
+                            <i data-lucide="network" class="project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Repository" class="project-link"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="External Link" class="project-link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Networking & Security Labs</h3>
+                        <p class="project-card-desc">
+                            A portfolio of networking topologies simulated via Cisco Packet Tracer, including static/dynamic routing, VLAN configurations, access control list security setups, DHCP servers, and exploratory penetration testing setups using Kali Linux.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Packet Tracer</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">CCNA Labs</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-card scroll-reveal">
+                        <div class="project-card-header">
+                            <i data-lucide="terminal" class="project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Repository" class="project-link"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="External Link" class="project-link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Problem Solving Practice</h3>
+                        <p class="project-card-desc">
+                            A curated repository of advanced algorithm solutions focusing on dynamic programming, search heuristics, tree traversals, and graphs. Maintained as a training log for competitive programming and software engineering optimization.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">Algorithms</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">04.</span> Experience Timeline</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="timeline-container">
+                    <!-- Timeline Line -->
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Exp Item 1 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header-card">
+                                <h3>Software Developer</h3>
+                                <span class="timeline-date">2024 – Present</span>
+                            </div>
+                            <span class="timeline-org">Self-Directed Projects</span>
+                            <ul class="timeline-achievements">
+                                <li>Conceptualized and coded object-oriented systems and relational data solutions using C++ and structured SQL.</li>
+                                <li>Implemented rigorous debugging, code modularity, memory efficiency practices, and performance tuning for algorithm projects.</li>
+                                <li>Applied structural programming architectures and object lifecycle principles to design reusable logic.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Exp Item 2 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header-card">
+                                <h3>Cybersecurity & Networking Learner</h3>
+                                <span class="timeline-date">2025 – Present</span>
+                            </div>
+                            <span class="timeline-org">Security Infrastructure Practice</span>
+                            <ul class="timeline-achievements">
+                                <li>Simulated networks, routing configurations, and access lists to test system communication pathways and secure them from access breaches.</li>
+                                <li>Developed shell-scripting automation and audited systems using Kali Linux command line, studying intrusion mechanics.</li>
+                                <li>Gained foundational understanding of firewalls, NAT, subnetting architecture, and network diagnostic utilities.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Exp Item 3 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header-card">
+                                <h3>Database Developer Learner</h3>
+                                <span class="timeline-date">2024 – Present</span>
+                            </div>
+                            <span class="timeline-org">Database Systems Practice</span>
+                            <ul class="timeline-achievements">
+                                <li>Designed entities, relationship schemas, integrity checks, and foreign key relations using Oracle SQL.</li>
+                                <li>Authored complex query lookups involving nested subqueries, aggregations, and inner/outer joins for mock business setups.</li>
+                                <li>Mastered normal forms (1NF, 2NF, 3NF, BCNF) to design data models with low storage overhead and high transactional integrity.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">05.</span> Services</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="laptop" class="service-icon"></i>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>
+                            Developing clean, structured backend software using C++ and Python. Designing object-oriented code architecture optimized for speed, reliability, and modularity.
+                        </p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="database" class="service-icon"></i>
+                        </div>
+                        <h3>Database Design & SQL</h3>
+                        <p>
+                            Designing normalized schema architectures, structuring robust SQL queries, setting integrity constraints, and optimizing query logic using Oracle Database.
+                        </p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="shield-alert" class="service-icon"></i>
+                        </div>
+                        <h3>Networking & Cyber Security</h3>
+                        <p>
+                            Configuring secure network routing protocols, performing network diagnostics, system administration via Linux terminals, and assessing infrastructural vulnerabilities.
+                        </p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="wrench" class="service-icon"></i>
+                        </div>
+                        <h3>Technical Problem Solving</h3>
+                        <p>
+                            Leveraging deep data structures and algorithmic knowledge to optimize resource-heavy computations, resolve software bottlenecks, and solve complex logic structures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Objective Section -->
+        <section class="objective-section section-padding">
+            <div class="container scroll-reveal">
+                <div class="objective-terminal glass-card">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="terminal-btn close"></span>
+                            <span class="terminal-btn minimize"></span>
+                            <span class="terminal-btn maximize"></span>
+                        </div>
+                        <div class="terminal-title">osama@qaha-sec:~ --objective</div>
+                    </div>
+                    <div class="objective-body">
+                        <div class="obj-prompt"><span class="prompt-user">osama@qaha-sec</span>:<span class="prompt-dir">~</span>$ cat career_objective.txt</div>
+                        <div class="obj-text">
+                            "To become a highly skilled cybersecurity and software engineering professional specializing in secure systems, networking infrastructure, and backend development while building impactful and reliable technology solutions."
+                        </div>
+                        <div class="obj-cursor"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="title-index">06.</span> Contact</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info scroll-reveal">
+                        <h3>Connect with Me</h3>
+                        <p class="contact-subtitle">Let's build secure solutions together. Reach out via the contact form or connect on social platforms.</p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <h4>EMAIL</h4>
+                                    <p><a href="mailto:m7mdos771@gmail.com" class="contact-link">m7mdos771@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i data-lucide="phone"></i>
+                                <div>
+                                    <h4>PHONE</h4>
+                                    <p><a href="tel:+201280994246" class="contact-link">+20 128 099 4246</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i data-lucide="link"></i>
+                                <div>
+                                    <h4>LINKEDIN</h4>
+                                    <p><a href="https://linkedin.com/in/mohammed-osama-a82a56354" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/mohammed-osama-a82a56354</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div>
+                                    <h4>GITHUB</h4>
+                                    <p><a href="https://github.com/mohamed-osama77" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/mohamed-osama77</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <h4>LOCATION</h4>
+                                    <p>Qaha, Egypt</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-card scroll-reveal">
+                        <form id="contact-form" action="#" method="POST" class="contact-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="user" class="input-icon"></i>
+                                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="mail" class="input-icon"></i>
+                                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="bookmark" class="input-icon"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper text-area-wrapper">
+                                    <textarea id="message" name="message" rows="5" placeholder="Hi Mohamed, let's collaborate on..." required></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Security Payload</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            <div id="form-feedback" class="form-feedback hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Mohamed Osama. Securely Handcrafted.</p>
+                <p class="footer-subtext">Built with HTML5, CSS3 Variables, &amp; Vanilla JavaScript.</p>
+            </div>
+            
+            <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+                <i data-lucide="chevron-up"></i>
+                <span>TOP</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
